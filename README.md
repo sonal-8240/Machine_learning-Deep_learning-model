@@ -1,0 +1,1 @@
+This repository contains machine learning models for cancer prediction using patient data. It currently includes a trained Feedforward Neural Network (FNN) model, with space to add more models in the future.
